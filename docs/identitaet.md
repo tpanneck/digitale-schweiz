@@ -24,6 +24,27 @@ Quellen: [eid.admin.ch/technology](https://www.eid.admin.ch/en/technology) ·
 [bj.admin.ch/staatliche-e-id](https://www.bj.admin.ch/de/staatliche-e-id) ·
 [Open-Source-Komponenten](https://swiyu-admin-ch.github.io/open-source-components/)
 
+### Die vier Rollen
+
+```plantuml
+@startuml
+skinparam backgroundColor #FBFBF8
+skinparam shadowing false
+skinparam defaultTextAlignment center
+actor "Holder\n(Bürgerin)" as H
+rectangle "Issuer\n(Aussteller)" as I
+rectangle "Verifier\n(Prüfer)" as V
+database "Registry\n(Base / Trust / Status)" as R
+I --> H : stellt Nachweis aus\n(OID4VCI)
+H --> V : weist vor\n(OID4VP)
+I ..> R : DID / Status
+V ..> R : prüft Vertrauen / Status
+@enduml
+```
+
+*Abb. 1: Die vier Rollen der swiyu-Vertrauensinfrastruktur — Aussteller, Holder
+(Wallet), Prüfer und die staatlichen Registries.*
+
 ## AGOV — das Behörden-Login (CH)
 
 Passwortloses **Behörden-Login** (AGOV-Access-App / FIDO-Token), ein Projekt der
@@ -61,5 +82,4 @@ Quellen: [European Digital Identity (EC)](https://digital-strategy.ec.europa.eu/
 
 !!! abstract "Platzhalter für Dein Material"
     Hier passt ergänzend: Vertrauensniveaus (QES/eID-LoA), Batch-Issuance,
-    OCA-Kartenbilder, konkrete Aussteller-/Verifier-Beispiele, Diagramm der
-    vier Rollen (PlantUML).
+    OCA-Kartenbilder, konkrete Aussteller-/Verifier-Beispiele.

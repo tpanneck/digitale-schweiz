@@ -51,6 +51,11 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  # Diagramme als PlantUML, build-time zu SVG (Befehl `plantuml` muss im PATH
+  # sein: lokal ein Wrapper auf ~/.local/plantuml/plantuml.jar, in der CI das
+  # apt-Paket `plantuml`).
+  - plantuml_markdown:
+      format: svg
 
 nav:
   - Start: index.md
