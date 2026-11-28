@@ -1,0 +1,65 @@
+site_name: Digitale Schweiz — Auslegeordnung
+site_description: >-
+  Identität, Handlungsfähigkeit und Zustellung — eine unabhängige Landkarte der
+  digitalen Verwaltung Schweiz, mit EU-Vergleich.
+site_author: Thorsten Panneck
+# Nach dem ersten Push setzen (Pages-URL), z. B.:
+# site_url: https://tpanneck.github.io/digitale-schweiz/
+
+theme:
+  name: material
+  language: de
+  icon:
+    logo: material/map-outline
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Dunkelmodus
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Hellmodus
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Start: index.md
+  - Identität: identitaet.md
+  - Handlungsfähigkeit: handlungsfaehigkeit.md
+  - Zustellung: zustellung.md
+  - EU-Vergleich: eu-vergleich.md
+  - Akteure & Anlaufstellen: akteure.md
+  - Methodik & Quellen: methodik.md
+
+copyright: >-
+  Unabhängige Zusammenstellung · keine amtliche Quelle · Stand 28.11.2026
